@@ -1,0 +1,27 @@
+{
+  "schemaNamespace": "CountriesAPI",
+  "input": {
+    "operationSearchPaths": [
+      "CountriesApp/GraphQL/**/*.graphql"
+    ],
+    "schemaSearchPaths": [
+      "schema.graphqls"
+    ]
+  },
+  "output": {
+    "testMocks": {
+      "none": {}
+    },
+    "schemaTypes": {
+      "path": "CountriesApp/GraphQL/Generated",
+      "moduleType": {
+        "embeddedInTarget": {
+          "name": "CountriesApp"
+        }
+      }
+    },
+    "operations": {
+      "inSchemaModule": {}
+    }
+  }
+}
